@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hello and welcome to my GitHub! My name is Aitor, and I'm a recently graduated Full-Stack Web Developer passionate about building projects across the entire development stack.<br>Here you'll find a collection of projects I've developed using different technologies and frameworks. My goal is to continuously learn, experiment, and grow as a developer by working with diverse tech stacks.<br><br>Right now, the next project I will be working on is a SaaS with AI integration to manage content from Social Media.<br><br>Feel free to explore my repositories and check out my story and projects at aitordev.vercel.app!
+Hello and welcome to my GitHub! My name is Aitor, and I'm a Full-Stack Web Developer passionate about building projects across the entire development stack.<br>Here you'll find a collection of projects I've developed using different technologies and frameworks. My goal is to continuously learn, experiment, and grow as a developer by working with diverse tech stacks.<br><br>Right now, the next project I will be working on is a SaaS with AI integration to manage reservations at a restaurant..<br><br>Feel free to explore my repositories and check out my story and projects at aitordev.vercel.app!
 
 
 ## 🌐 Socials:
